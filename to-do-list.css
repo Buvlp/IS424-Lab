@@ -13,6 +13,11 @@ body {
     box-shadow: 0 0 10px 2px #333333;
 }
 
+.my-list h1 {
+    border-bottom: 2px solid #333333;
+    padding-bottom: 8px;
+}
+
 .my-list ol {
     margin: 12px;
 }
